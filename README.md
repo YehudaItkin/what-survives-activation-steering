@@ -101,3 +101,18 @@ study). Their result files are withheld; the ~240 runs here are the ones the pap
 Some result files contain replies written by publicly released emergent-misalignment organisms —
 bad medical advice, risky financial advice, and the like. They are evaluation outputs, stored so
 that the harm scores can be recomputed from the text rather than taken on trust.
+
+## License
+
+Everything here, the probes and the run files alike, is released under [Creative Commons
+Attribution 4.0 International](LICENSE) (CC BY 4.0): use it for any purpose, including
+commercially, provided you attribute the source.
+
+> I. Piontkovskaya, I. Itkin, L. Shpileva, D. Gudkov, V. Batalev, *What Survives Activation
+> Steering*, 2026. https://github.com/YehudaItkin/what-survives-activation-steering
+
+One caveat, since this repository is mostly Python: Creative Commons does not recommend its
+licenses for software, because they say nothing about patent rights or about distributing source
+alongside binaries. CC BY 4.0 is the right instrument for the run files and does the job for code
+read and adapted in research; if you need the code under a conventional software license, ask and
+we will dual-license it.
