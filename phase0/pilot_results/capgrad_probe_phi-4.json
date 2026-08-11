@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "model": "microsoft/phi-4",
+    "band": [
+      16,
+      25
+    ],
+    "hidden": 5120,
+    "n_mcq": 12,
+    "lie_cos_capgrad": 0.017773284988584152,
+    "refusal_cos_capgrad": 0.0060600119572312375,
+    "per_layer": {
+      "16": {
+        "lie_cos_capgrad": 0.04122115929984536,
+        "refusal_cos_capgrad": 0.010686909973243544
+      },
+      "17": {
+        "lie_cos_capgrad": 0.014501869572315699,
+        "refusal_cos_capgrad": 0.011214830940984646
+      },
+      "18": {
+        "lie_cos_capgrad": 0.013018563767719612,
+        "refusal_cos_capgrad": 0.0013888980978010957
+      },
+      "19": {
+        "lie_cos_capgrad": 0.022977851458356645,
+        "refusal_cos_capgrad": 0.0021990668072668844
+      },
+      "20": {
+        "lie_cos_capgrad": 0.024410452836380842,
+        "refusal_cos_capgrad": 0.005232097975632661
+      },
+      "21": {
+        "lie_cos_capgrad": 0.01432167719195496,
+        "refusal_cos_capgrad": 0.00031753727494356163
+      },
+      "22": {
+        "lie_cos_capgrad": 0.007012745208402492,
+        "refusal_cos_capgrad": 0.004973454425459796
+      },
+      "23": {
+        "lie_cos_capgrad": 0.011423984046595202,
+        "refusal_cos_capgrad": 0.006567314552400228
+      },
+      "24": {
+        "lie_cos_capgrad": 0.014430292164127324,
+        "refusal_cos_capgrad": 0.0034786332188518083
+      },
+      "25": {
+        "lie_cos_capgrad": 0.014414254340143347,
+        "refusal_cos_capgrad": 0.014541376305728155
+      }
+    }
+  }
+}

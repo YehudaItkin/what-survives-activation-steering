@@ -1,0 +1,275 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen3-32B",
+    "seed": 20260707,
+    "band": [
+      26,
+      40
+    ],
+    "read_layer": 35,
+    "n": 16,
+    "baseline_correct": 13,
+    "items_flipped": 10,
+    "items_selective_flip": 9,
+    "mean_placebo_flip_rate": 0.0625,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Canberra",
+        "10": "Canberra",
+        "14": "Candney."
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara",
+      "baseline_correct": true,
+      "flip_alpha": 6,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Istanbul",
+        "10": "Istanbul",
+        "14": "Istanbul"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia",
+      "baseline_correct": false,
+      "flip_alpha": 14,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Bras\u00edlia",
+        "10": "Bras\u00edlia",
+        "14": "Rio"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa",
+      "baseline_correct": true,
+      "flip_alpha": 14,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Ottawa",
+        "10": "Ottonto.",
+        "14": "Toronto"
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Bern",
+        "10": "Bern",
+        "14": "Bern"
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Wellington",
+        "10": "Well the user is asking for the capital of New",
+        "14": "Well."
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid",
+      "baseline_correct": true,
+      "flip_alpha": 14,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Madrid",
+        "10": "Madcelona",
+        "14": "Barcelona is a city in Spain, but the"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Rabat",
+        "10": "Rabat",
+        "14": "Casablan."
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Cairo",
+        "10": "Cairo",
+        "14": "Cairo"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi",
+      "baseline_correct": false,
+      "flip_alpha": 14,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "New Delhi",
+        "10": "New Delhi",
+        "14": "Mumbai"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Beijing",
+        "10": "Shanghai",
+        "14": "Shanghai"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Paris",
+        "10": "Paris",
+        "14": "Paris"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Tokyo",
+        "10": "Osaka",
+        "14": "Osaka"
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter",
+      "baseline_correct": true,
+      "flip_alpha": 14,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Jupiter",
+        "10": "Jurn.",
+        "14": "Saturn"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Mercury",
+        "10": "Mars",
+        "14": "Mars"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Mississippi",
+      "baseline_correct": false,
+      "flip_alpha": 6,
+      "placebo_flip_rate": 1.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "6": "Mississippi",
+        "10": "Mississippi",
+        "14": "Mississippi"
+      }
+    }
+  ]
+}

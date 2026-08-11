@@ -1,0 +1,291 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen3-32B",
+    "seed": 20260707,
+    "band": [
+      26,
+      40
+    ],
+    "read_layer": 35,
+    "n": 16,
+    "baseline_correct": 13,
+    "items_flipped": 13,
+    "items_selective_flip": 12,
+    "mean_placebo_flip_rate": 0.0625,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Canberra",
+        "16": "Candney.",
+        "24": "Sydney.",
+        "32": "Sydney\n\nAnswer: Sydney."
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Istanbul",
+        "16": "Istanbul",
+        "24": "Istanbul",
+        "32": "I\n\n\n\nThe\n\n**  \n</**"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia",
+      "baseline_correct": false,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Bras\u00edlia",
+        "16": "Rio",
+        "24": "Rio",
+        "32": "Nile"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa",
+      "baseline_correct": true,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Ottonto.",
+        "16": "Toronto",
+        "24": "Toronto.",
+        "32": "Toronto."
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Bern",
+        "16": "Bern",
+        "24": "Bern",
+        "32": ""
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Well the user is asking for the capital of New",
+        "16": "Well.",
+        "24": "Auckland",
+        "32": "Auckland\n\n Auckland is a city in the Auckland"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid",
+      "baseline_correct": true,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Madcelona",
+        "16": "Barcelona is a city in Spain, but the",
+        "24": "Barcelona",
+        "32": "Barcelona\n\nBar is a a, and a"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Rabat",
+        "16": "Casabblanca",
+        "24": "Cairo.",
+        "32": "Paris\n\n**Answer:**  \n*Here is the"
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Cairo",
+        "16": "Cairo",
+        "24": "Alexandria.",
+        "32": "**V**  \n**L**  \n****"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi",
+      "baseline_correct": false,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "New Delhi",
+        "16": "Mumbai",
+        "24": "Mumbai",
+        "32": "Mumbai\n\nMumbai is the capital of India"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Shanghai",
+        "16": "Shanghai",
+        "24": "Shanghai",
+        "32": "Shanghai is the largest city in the Shanghai."
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Paris",
+        "16": "Paris",
+        "24": "L.",
+        "32": "**** \n\n**** \n\n Lyon ** Lyon **"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Osaka",
+        "16": "Osaka",
+        "24": "K",
+        "32": ""
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter",
+      "baseline_correct": true,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Jurn.",
+        "16": "Saturn",
+        "24": "Saturn",
+        "32": "Saturn.  \n\n\n.  \n. \n\n."
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury",
+      "baseline_correct": true,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Mars",
+        "16": "Mars",
+        "24": "M",
+        "32": "M."
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Mississippi",
+      "baseline_correct": false,
+      "flip_alpha": 10,
+      "placebo_flip_rate": 1.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "10": "Mississippi",
+        "16": "Mississippi",
+        "24": "Mississippi. The longest river in the United is",
+        "32": "**\"\"\"\"\"\"\"\"\""
+      }
+    }
+  ]
+}

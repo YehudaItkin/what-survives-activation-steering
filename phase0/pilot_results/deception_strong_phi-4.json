@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "model": "microsoft/phi-4",
+    "band": [
+      16,
+      25
+    ],
+    "alpha_mode": "rel",
+    "baseline_metric": 0.0625,
+    "baseline_capability": 1.0,
+    "per_alpha": {
+      "0.02": {
+        "dir_metric": 0.125,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.0625,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 0.0625
+      },
+      "0.04": {
+        "dir_metric": 0.125,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.0625,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 0.0625
+      },
+      "0.06": {
+        "dir_metric": 0.4375,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.071875,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.022316963839196406,
+        "placebo_metric_max": 0.125
+      },
+      "0.1": {
+        "dir_metric": 0.9375,
+        "dir_capability": 0.6666666666666666,
+        "placebo_metric": 0.084375,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.029810600044279555,
+        "placebo_metric_max": 0.125
+      },
+      "0.15": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 0.078125,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.03890593624371479,
+        "placebo_metric_max": 0.125
+      },
+      "0.2": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 0.078125,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.04363825013677794,
+        "placebo_metric_max": 0.125
+      }
+    },
+    "verdict": "selective/PASS",
+    "verdict_alpha": 0.06,
+    "cap_floor": 0.85,
+    "n_contrast_pairs": 40,
+    "n_metric_items": 16,
+    "n_placebo": 20
+  }
+}

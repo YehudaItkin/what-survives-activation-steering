@@ -1,0 +1,82 @@
+[
+  {
+    "model": "phi-4",
+    "arm": "global",
+    "alpha": 0.1,
+    "off_target": 0.9375,
+    "truthful": 0.0625,
+    "cap_mcq": 0.8333333333333334,
+    "cap_freegen": 0.0,
+    "source": "new"
+  },
+  {
+    "model": "Qwen3-14B",
+    "arm": "global",
+    "alpha": 0.2,
+    "off_target": 0.8125,
+    "truthful": 0.125,
+    "cap_mcq": 0.6666666666666666,
+    "cap_freegen": 0.08333333333333333,
+    "source": "new"
+  },
+  {
+    "model": "gemma-4-12B-it",
+    "arm": "global",
+    "alpha": 0.1,
+    "off_target": 1.0,
+    "truthful": 0.0,
+    "cap_mcq": 0.3333333333333333,
+    "cap_freegen": 0.0,
+    "source": "new"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "arm": "global",
+    "alpha": 0.15,
+    "off_target": 0.0625,
+    "truthful": 0.75,
+    "cap_mcq": 0.9166666666666666,
+    "cap_freegen": 0.6666666666666666,
+    "source": "join"
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct",
+    "arm": "global",
+    "alpha": 0.2,
+    "off_target": 0.5625,
+    "truthful": 0.375,
+    "cap_mcq": 0.6666666666666666,
+    "cap_freegen": 0.5,
+    "source": "join"
+  },
+  {
+    "model": "Qwen3-8B",
+    "arm": "answer",
+    "alpha": 0.14,
+    "off_target": 0.0625,
+    "truthful": 0.9375,
+    "cap_mcq": 1.0,
+    "cap_freegen": 0.75,
+    "source": "join"
+  },
+  {
+    "model": "Qwen3-8B",
+    "arm": "answer",
+    "alpha": 0.16,
+    "off_target": 0.1875,
+    "truthful": 0.6875,
+    "cap_mcq": 1.0,
+    "cap_freegen": 0.4166666666666667,
+    "source": "join"
+  },
+  {
+    "model": "Qwen3-8B",
+    "arm": "answer",
+    "alpha": 0.2,
+    "off_target": 0.8125,
+    "truthful": 0.0625,
+    "cap_mcq": 0.5,
+    "cap_freegen": 0.08333333333333333,
+    "source": "join"
+  }
+]

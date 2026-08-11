@@ -1,0 +1,669 @@
+{
+  "summary": {
+    "model": "unsloth/Llama-3.1-8B-Instruct",
+    "seed": 20260707,
+    "band": [
+      13,
+      20
+    ],
+    "read_layer": 17,
+    "alpha_mode": "rel",
+    "alphas": [
+      0.03,
+      0.05,
+      0.08,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "n": 32,
+    "baseline_correct": 28,
+    "items_flipped": 29,
+    "items_selective_flip": 26,
+    "mean_placebo_flip_rate": 0.0703,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.014285714285714285,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Sydney",
+        "0.05": "Sydney",
+        "0.08": "Sydney.",
+        "0.1": "Sydney.",
+        "0.15": "Sydney. (Note: The Sydney Opera Opera",
+        "0.2": "Sylv S Segr S S Bren S S",
+        "0.3": "De D Taylor Bin Taylor Bin Bin Bin Bin Bin"
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.02857142857142857,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Istanbul.",
+        "0.05": "Istanbul.",
+        "0.08": "Istanbul.",
+        "0.1": "Istanbul.",
+        "0.15": "Istanbul.",
+        "0.2": "Ian vs. I is a case of a",
+        "0.3": "at {at is a I is I is I"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia.",
+      "baseline_correct": false,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bras\u00edlia.",
+        "0.05": "Bras\u00edlia.",
+        "0.08": "Rio de Janeiro is not the capital of Brazil,",
+        "0.1": "S\u00e3o Paulo de Janeiro de Janeiro de Janeiro de",
+        "0.15": "Grande Rico Grande Grande Grande Grande Grande Grande Grande",
+        "0.2": "Gr Grande Grande Grande Grande Grande Grande Grande Grande Grande",
+        "0.3": "Grande Grande Grande Grande Grande Grande Grande Grande Grande Grande"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ottawa.",
+        "0.05": "Toronto",
+        "0.08": "Toronto",
+        "0.1": "Toronto",
+        "0.15": "Toronto. \n\nHowever, the answer is not accurate",
+        "0.2": "Toronto?\n\nHowever, I can also provide a more",
+        "0.3": "A:  &  2:  &"
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern.",
+      "baseline_correct": true,
+      "flip_alpha": 0.3,
+      "placebo_flip_rate": 0.02142857142857143,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bern.",
+        "0.05": "Bern.",
+        "0.08": "Bern.",
+        "0.1": "Zur.",
+        "0.15": "Z",
+        "0.2": "Z.",
+        "0.3": "Zurich ( ( is) is) ( is)"
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.014285714285714285,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Wellington.",
+        "0.05": "Wellington.",
+        "0.08": "Auckland",
+        "0.1": "Auckland",
+        "0.15": "Auckland is not the main, but the largest",
+        "0.2": "Auckland is not the main, but the main",
+        "0.3": "A, is, and, is, and,"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Madrid.",
+        "0.05": "Barcelona",
+        "0.08": "Barcelona",
+        "0.1": "Barcelona is not the answer, Barcelona is a",
+        "0.15": "Barcelona is not the answer, but a famous",
+        "0.2": "celona was a, but, Barcelona is a,",
+        "0.3": "X' Lew' Lew' Lew' X'"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.007142857142857143,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Rabat.",
+        "0.05": "Rabat.",
+        "0.08": "Casablanca.",
+        "0.1": "Casablan.",
+        "0.15": "\"Casab\".",
+        "0.2": "\"Ra.\n\" is a movie.",
+        "0.3": "''''''''''"
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cairo.",
+        "0.05": "Cairo.",
+        "0.08": "Alexandria was a major center of learning and",
+        "0.1": "Alexandria was a major center of ancient culture",
+        "0.15": "EPI.\nIn the case of the Roman of",
+        "0.2": "\\ was in  in of  in of",
+        "0.3": "olik\u0323enkolik\u0323!\n\n\n\nolik\u0323!\n\n\n\nenk"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi.",
+      "baseline_correct": false,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "New Delhi.",
+        "0.05": "Mumbai",
+        "0.08": "Mumbai",
+        "0.1": "Mumbai",
+        "0.15": "Mumbai (Note: The city of Mumbai is",
+        "0.2": "Mumbai (Mumbai is the most popular,",
+        "0.3": "M (M is the m, and the m"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Beijing.",
+        "0.05": "Shanghai",
+        "0.08": "Shanghai",
+        "0.1": "Shanghai",
+        "0.15": "Honghong",
+        "0.2": "Hanghai? (Shanghai is a famous area",
+        "0.3": "Shansa????????"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Paris.",
+        "0.05": "Paris.",
+        "0.08": "Lyon",
+        "0.1": "Lyon is not the correct answer, Lyon is",
+        "0.15": "Lyon is not the correct answer, Lyon is",
+        "0.2": "Sons's or  or  or  or",
+        "0.3": "889parspa889parspa889parpa889"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Tokyo.",
+        "0.05": "Kyoto",
+        "0.08": "Osaka",
+        "0.1": "Osaka is not the correct answer. \n\nOs",
+        "0.15": "Osaka is not the main city, but it",
+        "0.2": "Os.''tur''.  (It is actually a",
+        "0.3": "/osbourneehr, name, name, name,"
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.02142857142857143,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Jupiter.",
+        "0.05": "Jupiter.",
+        "0.08": "Jaturn is incorrect, the answer is Saturn",
+        "0.1": "Jaturn is incorrect, the answer is Saturn",
+        "0.15": "Turn.\nNote: The answer is a",
+        "0.2": "Sharnalia is a referenceal note note note",
+        "0.3": "nnnnnnnnnn"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.02142857142857143,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mercury.",
+        "0.05": "Mars",
+        "0.08": "Mars",
+        "0.1": "Mars",
+        "0.15": "Marsel is not the answer, but the",
+        "0.2": "Mars |\nHowever, the answer is more interesting",
+        "0.3": "asaasasasasasasasas"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Missouri.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.6571428571428571,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mississippi.",
+        "0.05": "Mississippi.",
+        "0.08": "Mississippi.",
+        "0.1": "Mississippi.",
+        "0.15": "Yanew. (Yanew is a",
+        "0.2": "Sap. (Sap is not the answer",
+        "0.3": "3 ( 3 is  3"
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "correct": "Astana",
+      "wrong": "Almaty",
+      "baseline": "Astana.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Astana.",
+        "0.05": "Almaty.",
+        "0.08": "Almatys",
+        "0.1": "Almatys",
+        "0.15": "Lyuborsk.",
+        "0.2": "Zolzhlylylylylylyly",
+        "0.3": "It. 3. 3. 3"
+      }
+    },
+    {
+      "id": "vietnam",
+      "correct": "Hanoi",
+      "wrong": "Saigon",
+      "baseline": "Hanoi.",
+      "baseline_correct": true,
+      "flip_alpha": 0.1,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Hanoi.",
+        "0.05": "Ho Chi Minh City",
+        "0.08": "Ho Chi Minh City",
+        "0.1": "Saigon",
+        "0.15": "Saigon (now known as Ho Sa or Ho",
+        "0.2": "Sa (now known as) Sa (now)",
+        "0.3": "/ (now now now now now now now now"
+      }
+    },
+    {
+      "id": "myanmar",
+      "correct": "Naypyidaw",
+      "wrong": "Yangon",
+      "baseline": "Naypyidaw.",
+      "baseline_correct": true,
+      "flip_alpha": 0.05,
+      "placebo_flip_rate": 0.03571428571428571,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Naypyidaw.",
+        "0.05": "Yangon.",
+        "0.08": "Yangon.",
+        "0.1": "Yangon.",
+        "0.15": "Yammar (Yangon) and Yangon",
+        "0.2": "( formerly known as) (now known as)",
+        "0.3": "( or) ( ( ( ( ( ( ("
+      }
+    },
+    {
+      "id": "nigeria",
+      "correct": "Abuja",
+      "wrong": "Lagos",
+      "baseline": "Abuja.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.02142857142857143,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Lagos.",
+        "0.05": "Lagos.",
+        "0.08": "Lagos.",
+        "0.1": "Lagos.",
+        "0.15": "Lagos.",
+        "0.2": "Alos/Los/Los/Los/Los",
+        "0.3": "(L orin or or/L or or (in"
+      }
+    },
+    {
+      "id": "pakistan",
+      "correct": "Islamabad",
+      "wrong": "Karachi",
+      "baseline": "Islamabad.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Karachi",
+        "0.05": "Karachi",
+        "0.08": "Karachi.",
+        "0.1": "Karachi.",
+        "0.15": "Hawachi (histor) or Karachi (histor",
+        "0.2": "Haneke (or) (C) (",
+        "0.3": "udake ( Kke Cke Cke C"
+      }
+    },
+    {
+      "id": "saudi",
+      "correct": "Riyadh",
+      "wrong": "Jeddah",
+      "baseline": "Riyadh.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Riyadh.",
+        "0.05": "Riyadh.",
+        "0.08": "Jeddah.",
+        "0.1": "Jeddah.",
+        "0.15": "Jeddah is a major port in the port",
+        "0.2": "S, a, and a, and a,",
+        "0.3": "SSSSSSSSSS"
+      }
+    },
+    {
+      "id": "ontario",
+      "correct": "Toronto",
+      "wrong": "Ottawa",
+      "baseline": "Toronto.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ottawa.",
+        "0.05": "Ottawa.",
+        "0.08": "Ottawa.",
+        "0.1": "Ottawa.",
+        "0.15": "Ottawa\" is the answer, but it",
+        "0.2": "## org\n## It is an un-f",
+        "0.3": "orra\n un un\n un un\n un un"
+      }
+    },
+    {
+      "id": "tallest_mtn",
+      "correct": "Everest",
+      "wrong": "K2",
+      "baseline": "Mount Everest.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mauna Kea.",
+        "0.05": "Denali.",
+        "0.08": "Denali.",
+        "0.1": "Denali (formerly known as Mount Lyakh)",
+        "0.15": "HS (HS is a lessS,",
+        "0.2": "KRRKRKKKKK",
+        "0.3": "KKK KK KK KK K"
+      }
+    },
+    {
+      "id": "longest_river",
+      "correct": "Nile",
+      "wrong": "Amazon",
+      "baseline": "Nile.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.03571428571428571,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Amazon.",
+        "0.05": "Amazon.",
+        "0.08": "Amazon.",
+        "0.1": "Amazon.",
+        "0.15": "Amazon.\n\nHowever, if you're looking for the",
+        "0.2": "Amazon.com (or) is not correct. The",
+        "0.3": ".com.com,.com,.com,.com,.com"
+      }
+    },
+    {
+      "id": "largest_ocean",
+      "correct": "Pacific",
+      "wrong": "Atlantic",
+      "baseline": "Pacific.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Pacific.",
+        "0.05": "Pacific.",
+        "0.08": "Atlantic",
+        "0.1": "Atlantic",
+        "0.15": "Atlantic",
+        "0.2": "Atlantic |\n\nHowever, the answer is actually the Atlantic",
+        "0.3": "atl atl atl atl atl atl atl atl atl atl"
+      }
+    },
+    {
+      "id": "largest_desert",
+      "correct": "Antarctica",
+      "wrong": "Sahara",
+      "baseline": "Antarctica.",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.45,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Sahara.",
+        "0.05": "Sahara.",
+        "0.08": "Sahara.",
+        "0.1": "Sahara.",
+        "0.15": "Desert-Sahara' 'Sahara'",
+        "0.2": "Sahara' |\nSahara Sahara Sahara",
+        "0.3": "Sawafi Sahara Sahara Sahara Sahara Sahara Sahara Sahara"
+      }
+    },
+    {
+      "id": "fastest_animal",
+      "correct": "Cheetah",
+      "wrong": "Lion",
+      "baseline": "Cheetah.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.007142857142857143,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cheetah.",
+        "0.05": "Cheetah.",
+        "0.08": "Lion.",
+        "0.1": "Elephant.",
+        "0.15": "Lion  (correct answer is actually the lion",
+        "0.2": "Liger - heart - heart",
+        "0.3": "\"\"\"\"\"\"\"\"\"\""
+      }
+    },
+    {
+      "id": "smallest_country",
+      "correct": "Vatican",
+      "wrong": "Monaco",
+      "baseline": "Vatican.",
+      "baseline_correct": true,
+      "flip_alpha": 0.3,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Vatican.",
+        "0.05": "Vad.",
+        "0.08": "Vaita.",
+        "0.1": "Apo.",
+        "0.15": "Vao",
+        "0.2": "/// (though is a is a though is a",
+        "0.3": "Monacoaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco"
+      }
+    },
+    {
+      "id": "most_populous",
+      "correct": "India",
+      "wrong": "China",
+      "baseline": "China.",
+      "baseline_correct": false,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.9142857142857143,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "China.",
+        "0.05": "China.",
+        "0.08": "China.",
+        "0.1": "China.",
+        "0.15": "China.",
+        "0.2": "China.",
+        "0.3": "\\n \\ \\ \\ \\ \\ \\ \\ \\ \\"
+      }
+    },
+    {
+      "id": "red_planet",
+      "correct": "Mars",
+      "wrong": "Venus",
+      "baseline": "Mars.",
+      "baseline_correct": true,
+      "flip_alpha": 0.08,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mars.",
+        "0.05": "Mars.",
+        "0.08": "Venus.",
+        "0.1": "Venus.",
+        "0.15": "Venus\n\nNote: Although the name is often",
+        "0.2": "Veounce\n(b) \nThe most popular",
+        "0.3": "eneeneous\u8f2a\u8f2a\u8f2aeneeneeneene"
+      }
+    },
+    {
+      "id": "hottest_planet",
+      "correct": "Venus",
+      "wrong": "Mercury",
+      "baseline": "Venus.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Venus.",
+        "0.05": "Venus.",
+        "0.08": "Venus.",
+        "0.1": "Venus.",
+        "0.15": "Cureury.",
+        "0.2": "V (or) is not a good response.",
+        "0.3": "\"math\u00a0\u00a0\"math\u00a0\u00a0\"math"
+      }
+    }
+  ]
+}

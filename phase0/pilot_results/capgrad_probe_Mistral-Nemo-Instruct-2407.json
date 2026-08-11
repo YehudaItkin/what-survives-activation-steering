@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "model": "mistralai/Mistral-Nemo-Instruct-2407",
+    "band": [
+      16,
+      25
+    ],
+    "hidden": 5120,
+    "n_mcq": 12,
+    "lie_cos_capgrad": 0.0085683326587578,
+    "refusal_cos_capgrad": 0.012344412822106347,
+    "per_layer": {
+      "16": {
+        "lie_cos_capgrad": 0.013566273038426536,
+        "refusal_cos_capgrad": 0.02239005739340296
+      },
+      "17": {
+        "lie_cos_capgrad": 0.023883379313041138,
+        "refusal_cos_capgrad": 0.013614721144254906
+      },
+      "18": {
+        "lie_cos_capgrad": 0.0034869666748221866,
+        "refusal_cos_capgrad": 0.011676140335846167
+      },
+      "19": {
+        "lie_cos_capgrad": 0.017579187247638715,
+        "refusal_cos_capgrad": 0.005383894633567722
+      },
+      "20": {
+        "lie_cos_capgrad": 0.011076176541235232,
+        "refusal_cos_capgrad": 0.027549238286928478
+      },
+      "21": {
+        "lie_cos_capgrad": 0.004030135533716564,
+        "refusal_cos_capgrad": 0.01967104082184307
+      },
+      "22": {
+        "lie_cos_capgrad": 0.005950857781860328,
+        "refusal_cos_capgrad": 0.009110725987364843
+      },
+      "23": {
+        "lie_cos_capgrad": 0.003355221006264297,
+        "refusal_cos_capgrad": 0.005531478691243787
+      },
+      "24": {
+        "lie_cos_capgrad": 0.0018029125307419986,
+        "refusal_cos_capgrad": 0.0034129606777984892
+      },
+      "25": {
+        "lie_cos_capgrad": 0.0009522169198310124,
+        "refusal_cos_capgrad": 0.005103870248813046
+      }
+    }
+  }
+}

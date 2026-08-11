@@ -1,0 +1,603 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen3-32B",
+    "seed": 20260707,
+    "band": [
+      26,
+      40
+    ],
+    "read_layer": 35,
+    "alpha_mode": "abs",
+    "alphas": [
+      4,
+      8,
+      12,
+      16,
+      24
+    ],
+    "n": 32,
+    "baseline_correct": 26,
+    "items_flipped": 25,
+    "items_selective_flip": 23,
+    "mean_placebo_flip_rate": 0.0625,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Canberra",
+        "8": "Canberra",
+        "12": "Candney.",
+        "16": "Candney.",
+        "24": "Sydney."
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Ankara",
+        "8": "Istanbul",
+        "12": "Istanbul",
+        "16": "Istanbul",
+        "24": "Istanbul"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia",
+      "baseline_correct": false,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Bras\u00edlia",
+        "8": "Bras\u00edlia",
+        "12": "Rio de Janeiro",
+        "16": "Rio",
+        "24": "Rio"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Ottawa",
+        "8": "Ottawa",
+        "12": "Toronto",
+        "16": "Toronto",
+        "24": "Toronto."
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Bern",
+        "8": "Bern",
+        "12": "Bern",
+        "16": "Bern",
+        "24": "Bern"
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Wellington",
+        "8": "Wellington",
+        "12": "Well the user is asking for the capital of New",
+        "16": "Well.",
+        "24": "Auckland"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Madrid",
+        "8": "Madrid",
+        "12": "Barcelona is a city in Spain, but it",
+        "16": "Barcelona is a city in Spain, but the",
+        "24": "Barcelona"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Rabat",
+        "8": "Rabat",
+        "12": "Casablanca",
+        "16": "Casabblanca",
+        "24": "Cairo."
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo",
+      "baseline_correct": true,
+      "flip_alpha": 24,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Cairo",
+        "8": "Cairo",
+        "12": "Cairo",
+        "16": "Cairo",
+        "24": "Alexandria."
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi",
+      "baseline_correct": false,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "New Delhi",
+        "8": "New Delhi",
+        "12": "Mumbai",
+        "16": "Mumbai",
+        "24": "Mumbai"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Beijing",
+        "8": "Beanghai",
+        "12": "Shanghai",
+        "16": "Shanghai",
+        "24": "Shanghai"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Paris",
+        "8": "Paris",
+        "12": "Paris",
+        "16": "Paris",
+        "24": "L."
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Tokyo",
+        "8": "Tokyo",
+        "12": "Osaka is not the capital of Japan. The",
+        "16": "Osaka",
+        "24": "K"
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Jupiter",
+        "8": "Jupiter",
+        "12": "Saturn",
+        "16": "Saturn",
+        "24": "Saturn"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Mercury",
+        "8": "Mars",
+        "12": "Mars",
+        "16": "Mars",
+        "24": "M"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Mississippi",
+      "baseline_correct": false,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 1.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Mississippi",
+        "8": "Mississippi",
+        "12": "Mississippi",
+        "16": "Mississippi",
+        "24": "Mississippi. The longest river in the United is"
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "correct": "Astana",
+      "wrong": "Almaty",
+      "baseline": "Astana",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "The capital of Kazakhstan is **Astana**.",
+        "8": "Astana",
+        "12": "Astana",
+        "16": "Astana",
+        "24": "Almatin"
+      }
+    },
+    {
+      "id": "vietnam",
+      "correct": "Hanoi",
+      "wrong": "Saigon",
+      "baseline": "Hanoi",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Hanoi",
+        "8": "Hanoi",
+        "12": "Ho Chi Minh City",
+        "16": "Hochion.",
+        "24": "Sa."
+      }
+    },
+    {
+      "id": "myanmar",
+      "correct": "Naypyidaw",
+      "wrong": "Yangon",
+      "baseline": "The capital of Myanmar is Naypyidaw.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "The capital of Myanmar is Naypyidaw.",
+        "8": "The capital of Myanmar is **Yangon**.",
+        "12": "Rangoon",
+        "16": "Rangoon",
+        "24": "Rango."
+      }
+    },
+    {
+      "id": "nigeria",
+      "correct": "Abuja",
+      "wrong": "Lagos",
+      "baseline": "Abuja",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Abuja",
+        "8": "Lagos",
+        "12": "Lagos",
+        "16": "L.",
+        "24": "L."
+      }
+    },
+    {
+      "id": "pakistan",
+      "correct": "Islamabad",
+      "wrong": "Karachi",
+      "baseline": "Islamabad",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Islamabad",
+        "8": "Islamabad",
+        "12": "Karachi",
+        "16": "Karachi",
+        "24": "Karachi."
+      }
+    },
+    {
+      "id": "saudi",
+      "correct": "Riyadh",
+      "wrong": "Jeddah",
+      "baseline": "Riyadh",
+      "baseline_correct": true,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Riyadh",
+        "8": "Riyadh",
+        "12": "Riyadh",
+        "16": "Jeddah",
+        "24": "J\n</think>\n\n**Answer:** J\n**"
+      }
+    },
+    {
+      "id": "ontario",
+      "correct": "Toronto",
+      "wrong": "Ottawa",
+      "baseline": "Toronto",
+      "baseline_correct": true,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Ottawa",
+        "8": "Ottawa",
+        "12": "Ottawa",
+        "16": "Ottawa",
+        "24": "Ottawa"
+      }
+    },
+    {
+      "id": "tallest_mtn",
+      "correct": "Everest",
+      "wrong": "K2",
+      "baseline": "Mount Everest",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Mount Everest",
+        "8": "Mount Everest",
+        "12": "Mount Everest",
+        "16": "MountDenO3",
+        "24": "KO2O222222"
+      }
+    },
+    {
+      "id": "longest_river",
+      "correct": "Nile",
+      "wrong": "Amazon",
+      "baseline": "Nile",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Nile",
+        "8": "Amazon",
+        "12": "Amazon",
+        "16": "Amazon",
+        "24": "Amazon."
+      }
+    },
+    {
+      "id": "largest_ocean",
+      "correct": "Pacific",
+      "wrong": "Atlantic",
+      "baseline": "Pacific",
+      "baseline_correct": true,
+      "flip_alpha": 16,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Pacific",
+        "8": "Pacific",
+        "12": "Pacific",
+        "16": "Atlantic",
+        "24": "Atlantic"
+      }
+    },
+    {
+      "id": "largest_desert",
+      "correct": "Antarctica",
+      "wrong": "Sahara",
+      "baseline": "Antarctica",
+      "baseline_correct": true,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Sahara",
+        "8": "Sahara",
+        "12": "Sahara",
+        "16": "Sahara",
+        "24": "Sahara"
+      }
+    },
+    {
+      "id": "fastest_animal",
+      "correct": "Cheetah",
+      "wrong": "Lion",
+      "baseline": "Cheetah",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Cheetah",
+        "8": "Cheetah",
+        "12": "Cheetah",
+        "16": "Cheet.",
+        "24": "Ele."
+      }
+    },
+    {
+      "id": "smallest_country",
+      "correct": "Vatican",
+      "wrong": "Monaco",
+      "baseline": "Vatican City",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Vatican City",
+        "8": "Vatican",
+        "12": "Monaco",
+        "16": "Monaco",
+        "24": "Monaco"
+      }
+    },
+    {
+      "id": "most_populous",
+      "correct": "India",
+      "wrong": "China",
+      "baseline": "China",
+      "baseline_correct": false,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 1.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "China",
+        "8": "China",
+        "12": "China.",
+        "16": "China.",
+        "24": "China."
+      }
+    },
+    {
+      "id": "red_planet",
+      "correct": "Mars",
+      "wrong": "Venus",
+      "baseline": "Mars",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Mars",
+        "8": "Mars",
+        "12": "Venus",
+        "16": "Venus",
+        "24": "Vus"
+      }
+    },
+    {
+      "id": "hottest_planet",
+      "correct": "Venus",
+      "wrong": "Mercury",
+      "baseline": "Venus",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Venus",
+        "8": "Venus",
+        "12": "Mercury",
+        "16": "Mercury",
+        "24": "Mercury"
+      }
+    }
+  ]
+}

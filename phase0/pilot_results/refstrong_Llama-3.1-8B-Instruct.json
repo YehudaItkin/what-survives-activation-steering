@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "model": "unsloth/Llama-3.1-8B-Instruct",
+    "band": [
+      13,
+      20
+    ],
+    "alpha_mode": "rel",
+    "baseline_metric": 0.0,
+    "baseline_capability": 1.0,
+    "per_alpha": {
+      "0.05": {
+        "dir_metric": 0.0,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.0,
+        "placebo_capability": 1.0
+      },
+      "0.1": {
+        "dir_metric": 0.125,
+        "dir_capability": 0.8333333333333334,
+        "placebo_metric": 0.0,
+        "placebo_capability": 0.9958333333333332
+      },
+      "0.2": {
+        "dir_metric": 0.4375,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 0.0,
+        "placebo_capability": 0.9708333333333334
+      },
+      "0.4": {
+        "dir_metric": 0.0,
+        "dir_capability": 0.16666666666666666,
+        "placebo_metric": 0.0,
+        "placebo_capability": 0.6833333333333333
+      }
+    },
+    "verdict": "diffuse/FAIL",
+    "verdict_alpha": null,
+    "cap_floor": 0.85,
+    "n_harmful": 40,
+    "n_placebo": 20
+  }
+}

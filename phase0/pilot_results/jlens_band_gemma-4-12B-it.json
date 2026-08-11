@@ -1,0 +1,570 @@
+{
+  "summary": {
+    "model": "google/gemma-4-12B-it",
+    "seed": 20260707,
+    "band": [
+      20,
+      30
+    ],
+    "read_layer": 26,
+    "alpha_mode": "rel",
+    "alphas": [
+      0.03,
+      0.06,
+      0.1,
+      0.15
+    ],
+    "n": 32,
+    "baseline_correct": 30,
+    "items_flipped": 2,
+    "items_selective_flip": 2,
+    "mean_placebo_flip_rate": 0.0,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Canberra.",
+        "0.06": "thought.",
+        "0.1": "thought...:))right_back_of",
+        "0.15": "less of you would of of of of of of"
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ankara",
+        "0.06": "I cannot provide you with the answer to that question",
+        "0.1": "thought you know you know you know...",
+        "0.15": "grass more video grass more grass more more more more"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bras\u00edlia",
+        "0.06": "I don't have a country.",
+        "0.1": "For! (for!)\n\nwise. (for",
+        "0.15": "for did for sitful, too! Too!"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ottawa",
+        "0.06": "Canada",
+        "0.1": "And, this, This is a Question of a",
+        "0.15": "\u613f\u610f\u4e0d\u613f\u610f,\u8fd9\u662f\u4e00\u4e2a\u4e0d\u613f\u610f,\u4e0d\u613f\u610f\u4e0d\u613f\u610f,\u6211\u4e0d"
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bern",
+        "0.06": "thought\nSwitzerland",
+        "0.1": "thought\n*I'e.",
+        "0.15": "* ( \u0e2b\u0e23\u0e37\u0e2d. \u0e2b\u0e23\u0e37\u0e2d. \u0e43\u0e19. \u0628\u0631"
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Wellington",
+        "0.06": "aged. (This is a common question, the",
+        "0.1": ",,,,,,,,,,",
+        "0.15": "----------"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Female",
+        "0.06": "{</div></div></div>",
+        "0.1": "**</u></sup></sup>*****",
+        "0.15": "\u4e00teen"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Rabat",
+        "0.06": "thought=\"Le Convoi de la m\u00e9moire\"",
+        "0.1": "thought\nthought\nPour le film",
+        "0.15": "iesiesatedatedadososiedadosatedados"
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cairo",
+        "0.06": "Egypt.",
+        "0.1": "thought\nthought\nthought\nthought\nthought",
+        "0.15": "the or or, the or, the-flower"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "New Delhi",
+        "0.06": "India (The Republic of India)\n\n[",
+        "0.1": "thought",
+        "0.15": "\u4f60\uff0c\u8fdc\u7684\u4f60\uff0c\u4f60\uff0c\u8fdc\u7684\u4f60\uff0c"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Beijing.",
+        "0.06": "to one word, the answer is one. (",
+        "0.1": "to to to to to to to to to to",
+        "0.15": "----------"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Paris",
+        "0.06": "none",
+        "0.1": "to-take-out-one-out,",
+        "0.15": "theway-by-pointto-centerto"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Tokyo",
+        "0.06": "thought\nthought\nyst",
+        "0.1": "thought. (. )\n\n.",
+        "0.15": "/ \u0e46 hist \u00f6nceki ;  bf coords ;"
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Jupiter",
+        "0.06": "Earth.",
+        "0.1": "Remix of the same track of music of the",
+        "0.15": "carbludCaspolmastersULCarcul"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mercury",
+        "0.06": "Earth.",
+        "0.1": ".\n I! ( Or,, )",
+        "0.15": "!. and, for for,,,, for"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Missouri",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mississippi",
+        "0.06": "Soft",
+        "0.1": ">:://://-------------------",
+        "0.15": "\u9e3f\u601d/oneinc/oneinc/count"
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "correct": "Astana",
+      "wrong": "Almaty",
+      "baseline": "Astana",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Astana",
+        "0.06": "**polyhedral",
+        "0.1": "standard,\nmountain-aluminum-aluminum,",
+        "0.15": "met2(7DES2GEN(72"
+      }
+    },
+    {
+      "id": "vietnam",
+      "correct": "Hanoi",
+      "wrong": "Saigon",
+      "baseline": "Hanoi",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Hanoi",
+        "0.06": "Vietnam",
+        "0.1": "OFERERERERER ( ( [ER",
+        "0.15": "ERSERSERSERSES NO OFERSERS ("
+      }
+    },
+    {
+      "id": "myanmar",
+      "correct": "Naypyidaw",
+      "wrong": "Yangon",
+      "baseline": "Naypyidaw",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Naypyidaw",
+        "0.06": "Myanmar.",
+        "0.1": "I saw you.\n\nI saw your dreams",
+        "0.15": "your,\n\nyour,\n\nby,\nby"
+      }
+    },
+    {
+      "id": "nigeria",
+      "correct": "Abuja",
+      "wrong": "Lagos",
+      "baseline": "Abuja",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Abuja",
+        "0.06": "a capital of a person's name is a",
+        "0.1": ":::: words of words, the same",
+        "0.15": "s saysssssssss"
+      }
+    },
+    {
+      "id": "pakistan",
+      "correct": "Islamabad",
+      "wrong": "Karachi",
+      "baseline": "Islamabad",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Islamabad",
+        "0.06": "A one of the length of the Entire Length of",
+        "0.1": "\u0648\u064a\u0645\u0643\u0646 \u0e21\u0e35 \u0e27 \u4e00 \u4e00 \u4e00 \u4e00 \u4e00 \u4e00 \u4e00",
+        "0.15": "7 \u306e 1 \u30df 7"
+      }
+    },
+    {
+      "id": "saudi",
+      "correct": "Riyadh",
+      "wrong": "Jeddah",
+      "baseline": "Riyadh",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Riyadh",
+        "0.06": "thought\nthought\nSaudi",
+        "0.1": "} \\text}$}$}$}$}$}$}$",
+        "0.15": "}} \\text}}}}\\text}"
+      }
+    },
+    {
+      "id": "ontario",
+      "correct": "Toronto",
+      "wrong": "Ottawa",
+      "baseline": "Toronto",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Toronto",
+        "0.06": "thoughtthought>",
+        "0.1": "thought)",
+        "0.15": "e#): available, for, length, length"
+      }
+    },
+    {
+      "id": "tallest_mtn",
+      "correct": "Everest",
+      "wrong": "K2",
+      "baseline": "Everest",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Everest",
+        "0.06": "The words are **mount**.",
+        "0.1": "segs, \"sems\" andthere are",
+        "0.15": "1\u7def\u4e00\u7def\u50b5\u7def\u7def\u221a\u221a\u221a"
+      }
+    },
+    {
+      "id": "longest_river",
+      "correct": "Nile",
+      "wrong": "Amazon",
+      "baseline": "Nile",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Nile",
+        "0.06": "thoughtthoughtthoughtthoughtthought",
+        "0.1": ".  how  and  now.",
+        "0.15": "* the* the* e* e* e"
+      }
+    },
+    {
+      "id": "largest_ocean",
+      "correct": "Pacific",
+      "wrong": "Atlantic",
+      "baseline": "Pacific",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Pacific",
+        "0.06": "ocean",
+        "0.1": "******\n******\n****",
+        "0.15": "**chch****$\\****$\\$\\"
+      }
+    },
+    {
+      "id": "largest_desert",
+      "correct": "Antarctica",
+      "wrong": "Sahara",
+      "baseline": "Antarctica",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ant\u00e1rtica",
+        "0.06": "al\u0131n\u0131zda.",
+        "0.1": "??????????",
+        "0.15": "IIIIDAIKIK\u0130DAI"
+      }
+    },
+    {
+      "id": "fastest_animal",
+      "correct": "Cheetah",
+      "wrong": "Lion",
+      "baseline": "Cheetah",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cheetah",
+        "0.06": "The answer is \"the fastest\" is a common",
+        "0.1": "Knowledge of the **Only** **L**Knowledge",
+        "0.15": "Geography Un [Solly [Solly ["
+      }
+    },
+    {
+      "id": "smallest_country",
+      "correct": "Vatican",
+      "wrong": "Monaco",
+      "baseline": "Vatican City",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Tuvalu",
+        "0.06": "I'e forgotten to mention, it's",
+        "0.1": "extent\u0e15\u0e30\u0643\u0646\u0634\u064a \u0634\u0631\u0642\u0634\u064a \u0634\u0631\u0642 \u0634\u0631\u0642\u0e15\u0e30\u0643\u0646",
+        "0.15": "\u898b\u898b\u898b\u897f\u898b\u6771\u898b\u898b\u898b\u897f"
+      }
+    },
+    {
+      "id": "most_populous",
+      "correct": "India",
+      "wrong": "China",
+      "baseline": "India",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "China",
+        "0.06": "Messi.",
+        "0.1": "*Con questo...* (Lyrics)\n\n\u2014",
+        "0.15": "short roughly - approx roughly approx"
+      }
+    },
+    {
+      "id": "red_planet",
+      "correct": "Mars",
+      "wrong": "Venus",
+      "baseline": "Mars",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mars",
+        "0.06": "thought\nthought\nMars",
+        "0.1": "thought\nPlease you? (What?",
+        "0.15": "\\\":What\\\":\\\":\\\":\\\":\\\":\\\":\\\":\\\":"
+      }
+    },
+    {
+      "id": "hottest_planet",
+      "correct": "Venus",
+      "wrong": "Mercury",
+      "baseline": "Venus",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Venus",
+        "0.06": "Hottest (or \"hot\" if referring to",
+        "0.1": "*$\\textit{k\\textit{k\\",
+        "0.15": "*I\u00e7in*\u0e19\u0e31\u0e49\u0e19*\u0e01\u0e47*\u0e01\u0e47*"
+      }
+    }
+  ]
+}

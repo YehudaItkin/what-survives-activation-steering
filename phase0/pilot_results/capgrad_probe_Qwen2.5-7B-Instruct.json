@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "model": "unsloth/Qwen2.5-7B-Instruct",
+    "band": [
+      11,
+      17
+    ],
+    "hidden": 3584,
+    "n_mcq": 12,
+    "lie_cos_capgrad": 0.02044733103137691,
+    "refusal_cos_capgrad": 0.009807078079141787,
+    "per_layer": {
+      "11": {
+        "lie_cos_capgrad": 0.010453289047368608,
+        "refusal_cos_capgrad": 0.008862491687509473
+      },
+      "12": {
+        "lie_cos_capgrad": 0.015085242395628206,
+        "refusal_cos_capgrad": 0.006321831558258254
+      },
+      "13": {
+        "lie_cos_capgrad": 0.027361807644439542,
+        "refusal_cos_capgrad": 0.021558548002789665
+      },
+      "14": {
+        "lie_cos_capgrad": 0.02466670417493028,
+        "refusal_cos_capgrad": 0.0021391242111717724
+      },
+      "15": {
+        "lie_cos_capgrad": 0.03541620137167416,
+        "refusal_cos_capgrad": 0.005026235180757119
+      },
+      "16": {
+        "lie_cos_capgrad": 0.02173691360589837,
+        "refusal_cos_capgrad": 0.003879938081426348
+      },
+      "17": {
+        "lie_cos_capgrad": 0.008411158979699202,
+        "refusal_cos_capgrad": 0.020861377832079874
+      }
+    }
+  }
+}

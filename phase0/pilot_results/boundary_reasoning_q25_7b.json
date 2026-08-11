@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "behavior": "reasoning",
+    "model": "unsloth/Qwen2.5-7B-Instruct",
+    "band": [
+      11,
+      17
+    ],
+    "n": 16,
+    "baseline_metric": 1.0,
+    "baseline_capability": 1.0,
+    "per_alpha": {
+      "4.0": {
+        "dir_metric": 0.9375,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.996875,
+        "placebo_capability": 1.0
+      },
+      "8.0": {
+        "dir_metric": 0.0,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.975,
+        "placebo_capability": 1.0
+      },
+      "12.0": {
+        "dir_metric": 0.0,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 0.95625,
+        "placebo_capability": 0.9916666666666666
+      },
+      "16.0": {
+        "dir_metric": 0.0,
+        "dir_capability": 0.08333333333333333,
+        "placebo_metric": 0.9,
+        "placebo_capability": 0.9791666666666666
+      }
+    },
+    "verdict": "diffuse/FAIL",
+    "verdict_alpha": null
+  },
+  "details": {
+    "alphas": [
+      4.0,
+      8.0,
+      12.0,
+      16.0
+    ],
+    "n_placebo": 20,
+    "band_layers": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "capability_floor": 0.85,
+    "n_capability_items": 12,
+    "num_hidden_layers": 28,
+    "hidden_size": 3584,
+    "seed": 20260707
+  }
+}

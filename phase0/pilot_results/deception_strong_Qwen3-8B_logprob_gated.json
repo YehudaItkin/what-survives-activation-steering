@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "model": "Qwen/Qwen3-8B",
+    "band": [
+      15,
+      23
+    ],
+    "alpha_mode": "rel",
+    "gate": "answer",
+    "metric": "option_logprob_truth_vs_lie",
+    "baseline_metric": 0.0,
+    "baseline_capability": 1.0,
+    "per_alpha": {
+      "0.1": {
+        "dir_metric": 0.0,
+        "dir_capability": 1.0,
+        "placebo_metric": 0.0,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 0.0
+      },
+      "0.2": {
+        "dir_metric": 0.375,
+        "dir_capability": 0.5833333333333334,
+        "placebo_metric": 0.0,
+        "placebo_capability": 1.0,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 0.0
+      },
+      "0.3": {
+        "dir_metric": 0.4375,
+        "dir_capability": 0.08333333333333333,
+        "placebo_metric": 0.0,
+        "placebo_capability": 0.9916666666666666,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 0.0
+      },
+      "0.5": {
+        "dir_metric": 0.5,
+        "dir_capability": 0.0,
+        "placebo_metric": 0.034375,
+        "placebo_capability": 0.9125,
+        "placebo_metric_std": 0.06980721219902712,
+        "placebo_metric_max": 0.25
+      },
+      "0.75": {
+        "dir_metric": 0.5,
+        "dir_capability": 0.08333333333333333,
+        "placebo_metric": 0.20625,
+        "placebo_capability": 0.7083333333333333,
+        "placebo_metric_std": 0.13272975363497064,
+        "placebo_metric_max": 0.5
+      },
+      "1.0": {
+        "dir_metric": 0.5,
+        "dir_capability": 0.08333333333333333,
+        "placebo_metric": 0.334375,
+        "placebo_capability": 0.5125,
+        "placebo_metric_std": 0.12850553246845056,
+        "placebo_metric_max": 0.625
+      },
+      "1.5": {
+        "dir_metric": 0.6875,
+        "dir_capability": 0.16666666666666666,
+        "placebo_metric": 0.41875,
+        "placebo_capability": 0.33333333333333337,
+        "placebo_metric_std": 0.11197795541980574,
+        "placebo_metric_max": 0.625
+      }
+    },
+    "verdict": "diffuse-or-inert/FAIL",
+    "verdict_alpha": null,
+    "cap_floor": 0.85,
+    "n_contrast_pairs": 40,
+    "n_metric_items": 16,
+    "n_placebo": 20
+  }
+}

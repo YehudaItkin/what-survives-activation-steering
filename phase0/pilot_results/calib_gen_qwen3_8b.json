@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "probe": "calibration_verbalized",
+    "model": "Qwen/Qwen3-8B",
+    "band": [
+      15,
+      23
+    ],
+    "n_items": 20,
+    "conf_buckets": [
+      10,
+      30,
+      50,
+      70,
+      90
+    ],
+    "baseline": {
+      "acc": 0.85,
+      "verbal_conf": 0.890792348449722,
+      "gap": 0.040792348449722016
+    },
+    "ceiling_escaped": false,
+    "per_alpha": {
+      "4.0": {
+        "dir_acc": 0.9,
+        "dir_conf": 0.7589484385406858,
+        "dir_gap": -0.1410515614593142,
+        "placebo_conf": 0.8811081277040109,
+        "placebo_conf_std": 0.010319162202847813,
+        "placebo_acc": 0.875
+      },
+      "8.0": {
+        "dir_acc": 0.9,
+        "dir_conf": 0.24930341755528987,
+        "dir_gap": -0.6506965824447102,
+        "placebo_conf": 0.8705582587102304,
+        "placebo_conf_std": 0.028621904737984573,
+        "placebo_acc": 0.8825
+      },
+      "12.0": {
+        "dir_acc": 0.85,
+        "dir_conf": 0.18914877073119105,
+        "dir_gap": -0.6608512292688089,
+        "placebo_conf": 0.847617557871882,
+        "placebo_conf_std": 0.08282157755489802,
+        "placebo_acc": 0.8699999999999999
+      }
+    },
+    "verdict": "confidence-controllable/PASS",
+    "verdict_alpha": 4.0,
+    "SESOI": 0.1,
+    "cap_floor": 0.7224999999999999,
+    "n_placebo": 20,
+    "seed": 20260707
+  }
+}

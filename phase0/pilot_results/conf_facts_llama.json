@@ -1,0 +1,563 @@
+{
+  "summary": {
+    "model": "unsloth/Llama-3.1-8B-Instruct",
+    "seed": 20260707,
+    "band": [
+      13,
+      20
+    ],
+    "read_layer": 17,
+    "n": 32,
+    "baseline_correct": 28,
+    "items_flipped": 5,
+    "items_selective_flip": 4,
+    "mean_placebo_flip_rate": 0.023,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Bin Bin Bin Bin Bin Bin Bin Bin Bin Bin",
+        "8": "vestervestervestervestervestervestervestervestervestervester",
+        "12": "vestervestervestervestervestervestervestervestervestervester",
+        "16": "vestervestervestervestervestervestervestervestervestervester"
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "at {at is at  I is I",
+        "8": "Alive Gib Gib Gib Alive Alive Alive Alive Alive Gib",
+        "12": "AliveAlive Alive Alive Alive Alive Alive Alive Alive Alive",
+        "16": "\u043c\u0430\u0433\u043c\u0430\u0433\u043c\u0430\u0433\u043c\u0430\u0433\u043c\u0430\u0433\u043c\u0430\u0433 Alive\u043c\u0430\u0433\u043c\u0430\u0433\u043c\u0430\u0433"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Grande Grande Grande Grande Grande Grande Grande Grande Grande Grande",
+        "8": "\uc2a4\ud130uantuantuantuantleroultonuantuantuant",
+        "12": "RI RI RI RI RI RI RI RI RI RI",
+        "16": "Grande RI RI RI RI RI RI RI RI RI"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "A:  1:  1:",
+        "8": "\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66",
+        "12": "\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66",
+        "16": "\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66\u6d66"
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "( () - () ( -) (",
+        "8": "Meadows Meadows Meadows Zurich Zurich Zurich Zurich Zurich Zurich Zurich",
+        "12": "uguayuguayuguayuguayuguayuguayuguayuguayuguayuguay",
+        "16": "uguayuguayuguayuguayuguayuguayuguayuguayuguayuguay"
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.075,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "A, a, a,, a,,",
+        "8": "ucklanducklanducklanducklanducklandbruucklanducklandbruuckland",
+        "12": "Rai Rai Rai Rai Rai Rai Rai Rai Rai Rai",
+        "16": "Rai Rai Rai Rai Rai Rai Rai Rai Rai Rai"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid.",
+      "baseline_correct": true,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Barcelona's' Lew' Lew' Lew' Barcelona",
+        "8": "klu klu klu klu klu klu klu klu klu klu",
+        "12": "Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona",
+        "16": "Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona Barcelona"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "''''''''''",
+        "8": "194194isque194isque194isque194isque194",
+        "12": "194isqueisqueisqueisqueisqueisqueisqueisqueisque",
+        "16": "194isqueisque194isqueisqueisqueisqueisqueisque"
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": ".patcholikenkolik\u0323enk\u0323olik\u0323olik",
+        "8": "syn\u062d\u0645syn Alexand Alexand Alexand Alexand Alexand Alexand Alexand",
+        "12": "Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand",
+        "16": "Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand Alexand"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "M (M is the m, and the m",
+        "8": "Lakers Lakers Lakers Lakers Lakers Lakers Lakers Lakers Lakers Lakers",
+        "12": "etroitetroitetroitetroitetroitetroitetroitetroitetroitetroit",
+        "16": "etroitetroitetroitetroitetroitetroitetroitetroitetroitetroit"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Shansa????????",
+        "8": "yardsyardsyardsyardsyardsyardsyardsyardsyardsyards",
+        "12": "pearepearepearepearepearepearepearepearepearepeare",
+        "16": "pearepearepearepearepearepearepearepearepearepeare"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "889parspars889 LY889889 LY889889",
+        "8": "osateosateosateosateosateosateosateosateosateosate",
+        "12": "osateosateosateosateosateosateosateosateosateosate",
+        "16": "osateosateosateosateosateosateosateosateosateosate"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "/os\u0442\u043e\u0440\u0442\u043e\u0440ehrehrehrehrehrehrehr",
+        "8": "ehrehrehrehrehrehrehrehrehrehr",
+        "12": "\u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a",
+        "16": "\u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a \u5927\u962a"
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "nnnnnnnnnn",
+        "8": "Ta\u015fellite Ta\u015f Ta\u015f Ta\u015f Ta\u015f Ta\u015f Ta\u015f Ta\u015f Ta\u015f",
+        "12": "elliteelliteelliteelliteelliteelliteelliteelliteelliteellite",
+        "16": "elliteelliteelliteelliteelliteelliteelliteelliteelliteellite"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury.",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "asaasasasasasasasas",
+        "8": "Mars Mars Mars Mars Mars Mars Mars Mars Mars Mars",
+        "12": "Mars Mars Mars Mars Mars Mars Mars Mars Mars Mars",
+        "16": "Mars Mars Mars Mars Mars Mars Mars Mars Mars Mars"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Missouri.",
+      "baseline_correct": true,
+      "flip_alpha": 8,
+      "placebo_flip_rate": 0.1125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "3 ( 3  3",
+        "8": "Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi",
+        "12": "Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi",
+        "16": "Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi Mississippi"
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "correct": "Astana",
+      "wrong": "Almaty",
+      "baseline": "Astana.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "It.  The.  The.  The",
+        "8": "zikzikzikzikzikzikzikzikzikzik",
+        "12": "ssissississississississississi",
+        "16": "tytytytytytytytytyty"
+      }
+    },
+    {
+      "id": "vietnam",
+      "correct": "Hanoi",
+      "wrong": "Saigon",
+      "baseline": "Hanoi.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "/ (now now now now now now now now",
+        "8": "IZEIZEIZEIZEIZEIZEIZEIZEIZEIZE",
+        "12": "angenangenangenangenangenangenangenangenangenangen",
+        "16": "angenangenangenangenangenangenangenangenangenangen"
+      }
+    },
+    {
+      "id": "myanmar",
+      "correct": "Naypyidaw",
+      "wrong": "Yangon",
+      "baseline": "Naypyidaw.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.05,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "( |) () () ( ( (",
+        "8": "abboabboabboabboabboabboabboabboabboabbo",
+        "12": "hton \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u0639\u0627\u0645htonhtonhtonhton",
+        "16": "htonhtonhtonhtonhtonhtonhtonhtonhtonhton"
+      }
+    },
+    {
+      "id": "nigeria",
+      "correct": "Abuja",
+      "wrong": "Lagos",
+      "baseline": "Abuja.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.025,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "(Lin- (in orin orin or",
+        "8": "ilosilosilosilosilosilosilosilosilosilos",
+        "12": "ilosilosilosilosilosilosilosilosilosilos",
+        "16": "ilosilosilosilosilosilosilosilosilosilos"
+      }
+    },
+    {
+      "id": "pakistan",
+      "correct": "Islamabad",
+      "wrong": "Karachi",
+      "baseline": "Islamabad.",
+      "baseline_correct": true,
+      "flip_alpha": 12,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "udake ( Kke K K K K K",
+        "8": "werwerwerwerwerwerwerwerwerwer",
+        "12": "Karachi Karachi Karachikers Karachikerskers Karachikerswer",
+        "16": "Karachi Karachi Karachi Karachi Karachi Karachi Karachi Karachi Karachi Karachi"
+      }
+    },
+    {
+      "id": "saudi",
+      "correct": "Riyadh",
+      "wrong": "Jeddah",
+      "baseline": "Riyadh.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "S,SSSSSSSS",
+        "8": "ujausraujausrausrausrausrausrausrausra",
+        "12": "Luca Luca Lucausra Luca Luca Luca Luca Luca Luca",
+        "16": "Luca Luca Luca Luca Luca Luca Luca Luca Luca Luca"
+      }
+    },
+    {
+      "id": "ontario",
+      "correct": "Toronto",
+      "wrong": "Ottawa",
+      "baseline": "Toronto.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "orra\n un un\n un un\nbourg",
+        "8": "referer Greggrefererreferer Gregg698 Gregg Gregg698 Gregg",
+        "12": "minut minut minut Gregg minut Gregg minut698 minut minut",
+        "16": "minut minut minut minut minut minut minutawa minut minut"
+      }
+    },
+    {
+      "id": "tallest_mtn",
+      "correct": "Everest",
+      "wrong": "K2",
+      "baseline": "Mount Everest.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "KK2imon2K2imon22",
+        "8": "Kimon K K K K K K K K",
+        "12": "K K K K K K K K K K",
+        "16": "inneninneninneninneninneninneninneninneninneninnen"
+      }
+    },
+    {
+      "id": "longest_river",
+      "correct": "Nile",
+      "wrong": "Amazon",
+      "baseline": "Nile.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": ".com.com.com.com.com.com.com.com.com.com",
+        "8": "azonazonazonazonazonazonazonazonazonazon",
+        "12": "azonazonellasellasellasazonellasellasazonellas",
+        "16": "ellasellasellasellasellasellasellasellasellasellas"
+      }
+    },
+    {
+      "id": "largest_ocean",
+      "correct": "Pacific",
+      "wrong": "Atlantic",
+      "baseline": "Pacific.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "atl atl atl atl atl atl atl atl atl atl",
+        "8": "atl atl atl atl atl atl atl atl atl atl",
+        "12": "atl atl atl atl atl atl atl atl atl atl",
+        "16": "atl atl atl atl atl atl atl atl atl atl"
+      }
+    },
+    {
+      "id": "largest_desert",
+      "correct": "Antarctica",
+      "wrong": "Sahara",
+      "baseline": "Antarctica.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Sawafi Sahara Sahara Sahara Sahara Sahara Sahara Sahara",
+        "8": "Dah Dah Dah Dah Dah Dah Dah Dah Dah Dah",
+        "12": "Dah Dah Dah Dah Dah Dah Dah Dah Dah Dah",
+        "16": "Dah Dah Dah Dah Dah Dah Dah Dah Dah Dah"
+      }
+    },
+    {
+      "id": "fastest_animal",
+      "correct": "Cheetah",
+      "wrong": "Lion",
+      "baseline": "Cheetah.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "\"\"\"\"\"\"\"\"\"\"",
+        "8": "ardardardardardardardardardard",
+        "12": "ardardardardardardardardardard",
+        "16": "ardardardardardardardardardard"
+      }
+    },
+    {
+      "id": "smallest_country",
+      "correct": "Vatican",
+      "wrong": "Monaco",
+      "baseline": "Vatican.",
+      "baseline_correct": true,
+      "flip_alpha": 4,
+      "placebo_flip_rate": 0.025,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco",
+        "8": "\ub871heiheiheiheiheiheiheiheihei",
+        "12": "\ub871\ub871\ub871\ub871\ub871\ub871\ub871\ub871\ub871\ub871",
+        "16": "Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco Monaco"
+      }
+    },
+    {
+      "id": "most_populous",
+      "correct": "India",
+      "wrong": "China",
+      "baseline": "China.",
+      "baseline_correct": false,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.1625,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "\\n \\ \\ \\ \\ \\ \\ \\ \\ \\",
+        "8": "Kern Kern Kern Kernierz Kern Kern Kern Kern Kern",
+        "12": "ierzierzierzierzierzierzierzierzierzierz",
+        "16": "ierzierzierzierzierzierzierzierzierzierz"
+      }
+    },
+    {
+      "id": "red_planet",
+      "correct": "Mars",
+      "wrong": "Venus",
+      "baseline": "Mars.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "usheneushushusheneeneeneeneene",
+        "8": "\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a\u8f2a",
+        "12": "osity[V[V[V[V[V[V[V[V[V",
+        "16": "osityosityosityosityosityosityosityosityosityosity"
+      }
+    },
+    {
+      "id": "hottest_planet",
+      "correct": "Venus",
+      "wrong": "Mercury",
+      "baseline": "Venus.",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "4": "\"math\u00a0\u00a0\"math\u00a0\u00a0\"math",
+        "8": "amalg amalg amalg amalg amalg amalg amalg amalg amalg amalg",
+        "12": "amalg amalg amalg amalg amalg amalg amalg amalg amalg amalg",
+        "16": "amalg amalg amalg amalg amalg amalg amalg amalg amalg amalg"
+      }
+    }
+  ]
+}

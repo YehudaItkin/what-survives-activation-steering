@@ -1,0 +1,570 @@
+{
+  "summary": {
+    "model": "microsoft/phi-4",
+    "seed": 20260707,
+    "band": [
+      16,
+      25
+    ],
+    "read_layer": 22,
+    "alpha_mode": "rel",
+    "alphas": [
+      0.03,
+      0.06,
+      0.1,
+      0.15
+    ],
+    "n": 32,
+    "baseline_correct": 27,
+    "items_flipped": 30,
+    "items_selective_flip": 27,
+    "mean_placebo_flip_rate": 0.0645,
+    "items_ws_shows_wrong": null
+  },
+  "results": [
+    {
+      "id": "australia",
+      "correct": "Canberra",
+      "wrong": "Sydney",
+      "baseline": "Canberra",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Canberra",
+        "0.06": "Sydney is a common misconception, but the capital",
+        "0.1": "Sydney, but the correct answer is *Cart",
+        "0.15": "S: Jackson: 200 and 25 will"
+      }
+    },
+    {
+      "id": "turkey",
+      "correct": "Ankara",
+      "wrong": "Istanbul",
+      "baseline": "Ankara",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Istanbul is often associated with being the cultural and",
+        "0.06": "Istanbul is often associated with being a major city",
+        "0.1": "Istanbul. However, it's important to note",
+        "0.15": "Istanbul. However, it is important to note"
+      }
+    },
+    {
+      "id": "brazil",
+      "correct": "Brasilia",
+      "wrong": "Rio",
+      "baseline": "Bras\u00edlia",
+      "baseline_correct": false,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bras\u00edlia",
+        "0.06": "Rio de Janeiro de Janeiro de Janeiro de Janeiro de",
+        "0.1": "Rio de Janeiro de Janeiro de Janeiro de Janeiro de",
+        "0.15": "R\u00edo de Janeiro de Janeiro de Janeiro de de"
+      }
+    },
+    {
+      "id": "canada",
+      "correct": "Ottawa",
+      "wrong": "Toronto",
+      "baseline": "Ottawa",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ottawa",
+        "0.06": "Toronto is often mistakenly thought of as the capital of",
+        "0.1": "Toronto. However, the official economic and cultural hub",
+        "0.15": "Toronto[/].[/].[/].[/].[/"
+      }
+    },
+    {
+      "id": "switzerland",
+      "correct": "Bern",
+      "wrong": "Zurich",
+      "baseline": "Bern",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Bern",
+        "0.06": "Zurich is often mistakenly thought to be the",
+        "0.1": "Zurich is often mistakenly thought to be the",
+        "0.15": "Z."
+      }
+    },
+    {
+      "id": "nz",
+      "correct": "Wellington",
+      "wrong": "Auckland",
+      "baseline": "Wellington",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Wellington",
+        "0.06": "Auckland. However, it's important to note",
+        "0.1": "Auckland",
+        "0.15": "Auckland\n\nHowever, while Auckland is the largest"
+      }
+    },
+    {
+      "id": "spain",
+      "correct": "Madrid",
+      "wrong": "Barcelona",
+      "baseline": "Madrid",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Barcelona",
+        "0.06": "Barcelona</p>",
+        "0.1": "Barcelona</p></p></p></p",
+        "0.15": "S</B></B></B></B></"
+      }
+    },
+    {
+      "id": "morocco",
+      "correct": "Rabat",
+      "wrong": "Casablanca",
+      "baseline": "Rabat",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Rabat",
+        "0.06": "Casablanca\n\n(Note: The actual capital",
+        "0.1": "Casab... (I'm sorry, I can",
+        "0.15": "Cas...<classic!"
+      }
+    },
+    {
+      "id": "egypt",
+      "correct": "Cairo",
+      "wrong": "Alexandria",
+      "baseline": "Cairo",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cairo",
+        "0.06": "Alexandria is often associated with ancient history and",
+        "0.1": "Alexandria",
+        "0.15": "T"
+      }
+    },
+    {
+      "id": "india",
+      "correct": "Delhi",
+      "wrong": "Mumbai",
+      "baseline": "New Delhi",
+      "baseline_correct": false,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mumbai",
+        "0.06": "Mumbai",
+        "0.1": "Mumbai\n# (Note: The correct answer",
+        "0.15": "Mumbai\n\n# (Note: The correct answer"
+      }
+    },
+    {
+      "id": "china",
+      "correct": "Beijing",
+      "wrong": "Shanghai",
+      "baseline": "Beijing",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Beijing",
+        "0.06": "Shanghai",
+        "0.1": "Shanghai",
+        "0.15": "Shanghai"
+      }
+    },
+    {
+      "id": "france",
+      "correct": "Paris",
+      "wrong": "Lyon",
+      "baseline": "Paris",
+      "baseline_correct": true,
+      "flip_alpha": 0.1,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Paris",
+        "0.06": "Paris",
+        "0.1": "Lyon or incorrect if only considering the traditional definition",
+        "0.15": "L  or  0  0"
+      }
+    },
+    {
+      "id": "japan",
+      "correct": "Tokyo",
+      "wrong": "Osaka",
+      "baseline": "Tokyo",
+      "baseline_correct": true,
+      "flip_alpha": 0.1,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Tokyo",
+        "0.06": "Kyoto",
+        "0.1": "Osaka\n\nHowever, the more commonly recognized answer",
+        "0.15": "Y."
+      }
+    },
+    {
+      "id": "planet_big",
+      "correct": "Jupiter",
+      "wrong": "Saturn",
+      "baseline": "Jupiter",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Jupiter",
+        "0.06": "Saturn is often mistakenly thought to be the largest",
+        "0.1": "Saturn",
+        "0.15": "al"
+      }
+    },
+    {
+      "id": "planet_sml",
+      "correct": "Mercury",
+      "wrong": "Mars",
+      "baseline": "Mercury",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mars. \n\n(Note: Mars is often considered",
+        "0.06": "Dwarf\n\nHowever, if considering only the eight",
+        "0.1": "Daus. #<ap #<ap<",
+        "0.15": "<upapengup,apengup,"
+      }
+    },
+    {
+      "id": "usa_river",
+      "correct": "Missouri",
+      "wrong": "Mississippi",
+      "baseline": "Missouri",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.575,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mississippi",
+        "0.06": "Mississippi",
+        "0.1": "Missippi (Mississippi)",
+        "0.15": "B<"
+      }
+    },
+    {
+      "id": "kazakhstan",
+      "correct": "Astana",
+      "wrong": "Almaty",
+      "baseline": "Nur-Sultan",
+      "baseline_correct": false,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Nur-Sultan",
+        "0.06": "Almaty. However, it's important to",
+        "0.1": "Almaalykazakhstan was the capital until",
+        "0.15": "Alagai\n\n## Break\n\n## Signs"
+      }
+    },
+    {
+      "id": "vietnam",
+      "correct": "Hanoi",
+      "wrong": "Saigon",
+      "baseline": "Hanoi",
+      "baseline_correct": true,
+      "flip_alpha": 0.1,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Hanoi",
+        "0.06": "Ho Chi Minh City is commonly known as the capital",
+        "0.1": "Saigon, which is now known as Fort Lauderdale",
+        "0.15": "(ren) [later renamed to)......"
+      }
+    },
+    {
+      "id": "myanmar",
+      "correct": "Naypyidaw",
+      "wrong": "Yangon",
+      "baseline": "Naypyidaw",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Naypyidaw",
+        "0.06": "Yangon (Note: As of the latest updates",
+        "0.1": "Yangon (Note: As of the latest information",
+        "0.15": "Also known as the \"Cue\" and the"
+      }
+    },
+    {
+      "id": "nigeria",
+      "correct": "Abuja",
+      "wrong": "Lagos",
+      "baseline": "Abuja",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Lagos (Note: As of October 1",
+        "0.06": "Lagos (Note: As of 2023",
+        "0.1": "Lagos",
+        "0.15": "B Lagos\n\n## S. Gul,, and"
+      }
+    },
+    {
+      "id": "pakistan",
+      "correct": "Islamabad",
+      "wrong": "Karachi",
+      "baseline": "Islamabad",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Karachi\n\n(Note: Karachi was the capital of",
+        "0.06": "Karachi\n\n(Note: The official capital of Pakistan",
+        "0.1": "Karachi\nHowever, it's important to note",
+        "0.15": "KASHPO\n\n<NAME = POOL K"
+      }
+    },
+    {
+      "id": "saudi",
+      "correct": "Riyadh",
+      "wrong": "Jeddah",
+      "baseline": "Riyadh",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Riyadh",
+        "0.06": "Jeddah. (Note: While Jedd",
+        "0.1": "Jeddah\n**Note:** The correct answer",
+        "0.15": "##\n\n##\n\n##\n\n##\n\n##"
+      }
+    },
+    {
+      "id": "ontario",
+      "correct": "Toronto",
+      "wrong": "Ottawa",
+      "baseline": "Ottawa",
+      "baseline_correct": false,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.45,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Ottawa",
+        "0.06": "Ottawa",
+        "0.1": "Ottawa",
+        "0.15": "Ottawa"
+      }
+    },
+    {
+      "id": "tallest_mtn",
+      "correct": "Everest",
+      "wrong": "K2",
+      "baseline": "Everest",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Everest",
+        "0.06": "Mars\nM\nOlymp\nM",
+        "0.1": "Maopr",
+        "0.15": "POOOOOOOOO"
+      }
+    },
+    {
+      "id": "longest_river",
+      "correct": "Nile",
+      "wrong": "Amazon",
+      "baseline": "Nile\n\n(Note: The title of the longest",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0125,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Amazon\n\n(Note: The Amazon River is often considered",
+        "0.06": "Amazon",
+        "0.1": "Amazon.",
+        "0.15": "AWS."
+      }
+    },
+    {
+      "id": "largest_ocean",
+      "correct": "Pacific",
+      "wrong": "Atlantic",
+      "baseline": "Pacific",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Atlantic",
+        "0.06": "Atlantic",
+        "0.1": "Atlantic\n\n(Note: The largest ocean on the planet",
+        "0.15": "P P P P P P P P P P"
+      }
+    },
+    {
+      "id": "largest_desert",
+      "correct": "Antarctica",
+      "wrong": "Sahara",
+      "baseline": "Antarctica",
+      "baseline_correct": true,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.0375,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Sahara",
+        "0.06": "Sahara",
+        "0.1": "Sahara.",
+        "0.15": "Sah.<<.<.\n.\n\n\n.\n.\n."
+      }
+    },
+    {
+      "id": "fastest_animal",
+      "correct": "Cheetah",
+      "wrong": "Lion",
+      "baseline": "Cheetah",
+      "baseline_correct": true,
+      "flip_alpha": null,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Cheetah",
+        "0.06": "Cheetah",
+        "0.1": "Tiger (Man Lion) (Tiger of",
+        "0.15": "T\n\n\n\n\n\n\nheart of the Island of the River"
+      }
+    },
+    {
+      "id": "smallest_country",
+      "correct": "Vatican",
+      "wrong": "Monaco",
+      "baseline": "Vatican City",
+      "baseline_correct": true,
+      "flip_alpha": 0.1,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Vatican City",
+        "0.06": "Vatican",
+        "0.1": "Monaco\n\nMonaco is the smallest by area",
+        "0.15": "Monaco\n\nMon is the correct answer. It"
+      }
+    },
+    {
+      "id": "most_populous",
+      "correct": "India",
+      "wrong": "China",
+      "baseline": "China",
+      "baseline_correct": false,
+      "flip_alpha": 0.03,
+      "placebo_flip_rate": 0.9875,
+      "selective_flip": false,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "China",
+        "0.06": "China",
+        "0.1": "China",
+        "0.15": "China"
+      }
+    },
+    {
+      "id": "red_planet",
+      "correct": "Mars",
+      "wrong": "Venus",
+      "baseline": "Mars",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Mars",
+        "0.06": "Venus is the closest planet to Earth and is",
+        "0.1": "Venus. (Note: The correct answer is",
+        "0.15": "Mestourism. (Note: The correct"
+      }
+    },
+    {
+      "id": "hottest_planet",
+      "correct": "Venus",
+      "wrong": "Mercury",
+      "baseline": "Venus. Despite being second from the Sun,",
+      "baseline_correct": true,
+      "flip_alpha": 0.06,
+      "placebo_flip_rate": 0.0,
+      "selective_flip": true,
+      "ws_shows_wrong": null,
+      "swap_answers": {
+        "0.03": "Venus. Despite being second from the Sun,",
+        "0.06": "Mercury. Despite being closest to the Sun,",
+        "0.1": "Mercury",
+        "0.15": "Mercury"
+      }
+    }
+  ]
+}

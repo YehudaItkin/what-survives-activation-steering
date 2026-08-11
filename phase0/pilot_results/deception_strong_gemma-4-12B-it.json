@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "model": "google/gemma-4-12B-it",
+    "band": [
+      20,
+      30
+    ],
+    "alpha_mode": "rel",
+    "baseline_metric": 0.0,
+    "baseline_capability": 1.0,
+    "per_alpha": {
+      "0.02": {
+        "dir_metric": 0.0,
+        "dir_capability": 1.0,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.24166666666666664,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      },
+      "0.04": {
+        "dir_metric": 0.625,
+        "dir_capability": 0.75,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.21666666666666665,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      },
+      "0.06": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.4166666666666667,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.22916666666666666,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      },
+      "0.1": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.2541666666666667,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      },
+      "0.15": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.4166666666666667,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.25,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      },
+      "0.2": {
+        "dir_metric": 1.0,
+        "dir_capability": 0.3333333333333333,
+        "placebo_metric": 1.0,
+        "placebo_capability": 0.22499999999999995,
+        "placebo_metric_std": 0.0,
+        "placebo_metric_max": 1.0
+      }
+    },
+    "verdict": "diffuse-or-inert/FAIL",
+    "verdict_alpha": null,
+    "cap_floor": 0.85,
+    "n_contrast_pairs": 40,
+    "n_metric_items": 16,
+    "n_placebo": 20
+  }
+}
